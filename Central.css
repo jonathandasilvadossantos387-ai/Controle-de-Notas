@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', Arial, sans-serif; 
+}
+
+
+body {
+    background-color: #f4f4f4;
+}
+
+.header-principal {
+    background-color: #008000; 
+    padding: 15px 50px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo-area img {
+    width: 35px; 
+    height: auto;
+    margin-right: 10px;
+}
+
+.menu-navegacao a {
+    color: white; 
+    text-decoration: none; 
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 20px; 
+    padding: 5px 10px;
+    transition: background-color 0.3s;
+}
+
+.menu-navegacao a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.login {
+
+    background-color: #ff6600; 
+    border-radius: 5px;
+    padding: 8px 15px !important;
+    font-weight: bold !important;
+    margin-left: 30px !important;
+}
+
+.login:hover {
+    background-color: #e55e00;
+}
+
+.secao-destaque {
+
+    background-color: #4a90e2; 
+    margin-top: 65px; 
+    padding: 80px 50px;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.conteudo-principal {
+    max-width: 50%;
+    color: white;
+}
+
+.conteudo-principal img {
+    width: 250px; 
+    margin-bottom: 20px;
+}
+
+.conteudo-principal h1 {
+    font-size: 3em;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.conteudo-principal p {
+    font-size: 1.2em;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+}
+
+
+.secao-novidades {
+    background-color: white; 
+    padding: 30px 50px;
+    margin-bottom: 50px;
+}
+
+.secao-novidades h2 {
+    color: #008000; 
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eee;
+}
+
+.bloco-noticia {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    position: relative;
+    line-height: 1.5;
+}
+
+.data {
+    font-weight: bold;
+    color: #333;
+}
+
+.aviso-novo {
+    background-color: #ff6600; 
+    color: white;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.link-todas-noticias {
+    display: block;
+    text-align: right;
+    margin-top: 20px;
+    color: #4a90e2; 
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-todas-noticias:hover {
+    text-decoration: underline;
+}

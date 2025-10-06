@@ -1,0 +1,35 @@
+
+.admin-menu {
+
+    background-color: brown;
+    padding: 15px 0;
+    text-align: center;
+    width: 100%;
+
+}
+
+.admin-menu {
+
+    color: blueviolet;
+    text-decoration: nome;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    background-color: azure;
+    transition: background-color 0.3s else;
+
+}
+
+.admin-menu a:hover {
+
+    background-color: brown;
+
+}
+.main-content-wrapper {
+   background-color: #68b4c2;
+    display: flex;
+    min-height: 100vh;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+}
